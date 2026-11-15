@@ -152,7 +152,7 @@ const GROOM: Party = {
   startsAt: "2026-11-29T11:00:00+07:00",
   hall: "Sảnh Khánh Tiết",
   venue: "Trung tâm Hội nghị Quốc gia",
-  address: "57 Phạm Hùng, Mễ Trì, Nam Từ Liêm, Hà Nội",
+  address: "57 Phạm Hùng, Phường Từ Liêm, Hà Nội",
   addressNote: "(Lối vào theo cổng số 3 đường Phạm Hùng)",
   city: "Hà Nội",
   // Link ghim sẵn do nhà trai gửi — mở đúng điểm đón khách, không phải link
